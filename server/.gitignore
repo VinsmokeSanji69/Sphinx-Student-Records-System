@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Backups contain application data and must remain local.
+backups/*
+!backups/.gitignore

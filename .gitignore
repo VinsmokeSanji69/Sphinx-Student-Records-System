@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment files (safe examples are explicitly retained)
+.env
+.env.*
+**/.env
+**/.env.*
+!client/.env.example
+!server/.env.example
+
+# Build, coverage, and runtime output
+client/dist/
+coverage/
+*.log
+logs/
+*.pid
+
+# Databases, dumps, and backups
+*.dump
+*.backup
+*.bak
+*.sql.gz
+server/backups/
+
+# Private verification evidence and machine-specific audit helpers
+artifacts/
+client/scripts/
+server/task*-*.js
+PROJECT_AUDIT.md
+TASK_*_REPORT.md
+FINAL_REPORT.md
+
+# Browser profiles and local automation state
+.browser-tools/
+.github-cli/
+.playwright/
+playwright-report/
+test-results/
+browser-profile*/
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+*.tmp
+*.swp
+*~
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
